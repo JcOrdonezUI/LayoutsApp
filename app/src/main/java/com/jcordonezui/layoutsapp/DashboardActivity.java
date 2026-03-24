@@ -1,6 +1,8 @@
 package com.jcordonezui.layoutsapp;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -16,7 +18,7 @@ public class DashboardActivity extends AppCompatActivity {
     }
 
     Button btnProfile = findViewById(R.id.btnProfile);
-    btnProfile.setOnClickListener(view /> {
+    btnProfile.setOnClickListener(view -> {
         Intent intent = new Intent(this, ProfileActivity.class);
         startActivity(intent);
     });
